@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is a vector database?",
+    "answer": "A vector database stores high-dimensional embeddings and supports similarity search to retrieve semantically related items quickly."
+  },
+  {
+    "question": "What is Qdrant?",
+    "answer": "Qdrant is an open-source vector database built for high-performance similarity search with features like payload metadata filtering and hybrid search."
+  },
+  {
+    "question": "What is an embedding?",
+    "answer": "An embedding maps data such as text or images into a numerical vector so that semantically similar items are close in that space."
+  },
+  {
+    "question": "Why HNSW for search?",
+    "answer": "HNSW is a graph-based ANN index that offers excellent recall-latency trade-offs for large vector collections."
+  },
+  {
+    "question": "Cosine vs Euclidean vs Dot?",
+    "answer": "Cosine measures angle (direction), Euclidean measures distance, and dot product correlates with magnitude and direction; choice depends on model behavior."
+  },
+  {
+    "question": "What is hybrid search?",
+    "answer": "Hybrid search blends keyword and vector signals, often improving relevance by combining lexical precision with semantic recall."
+  },
+  {
+    "question": "How do I filter results in Qdrant?",
+    "answer": "Attach metadata (payload) to points and use filters such as numeric ranges, exact matches, and logical conditions alongside vector search."
+  },
+  {
+    "question": "How do I scale Qdrant?",
+    "answer": "Use sharding, snapshotting, and quantization; tune HNSW params and hardware to balance memory, recall, and latency."
+  },
+  {
+    "question": "What is RAG?",
+    "answer": "Retrieval-Augmented Generation retrieves relevant context from a vector store and feeds it to a language model to ground responses."
+  },
+  {
+    "question": "How do recommendations work?",
+    "answer": "Represent items as embeddings and retrieve nearest neighbors to a liked item or a centroid of multiple positives (and optionally push away negatives)."
+  },
+  {
+    "question": "How do I choose an embedding model?",
+    "answer": "Pick a model aligned with your modality and domain; use sentence-transformers for text and CLIP-like models for image or cross-modal tasks."
+  },
+  {
+    "question": "What is payload metadata?",
+    "answer": "Payload is arbitrary JSON attached to a vector point; it\u2019s used to filter, group, or enrich search results."
+  }
+]

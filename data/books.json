@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "year": 1965,
+    "description": "On the desert world Arrakis, rival houses fight over a rare spice while a young heir confronts destiny and ecology."
+  },
+  {
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "year": 1985,
+    "description": "A gifted child is trained through war games to command fleets against a mysterious alien species."
+  },
+  {
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "year": 1895,
+    "description": "A Victorian inventor travels far into the future and witnesses the long arc of human evolution."
+  },
+  {
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "year": 1932,
+    "description": "In a controlled society of engineered citizens, comfort and conformity hide the cost of freedom."
+  },
+  {
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "year": 1984,
+    "description": "A washed-up hacker is hired for a final job and dives into cyberspace, AI intrigue, and corporate power."
+  },
+  {
+    "title": "Snow Crash",
+    "author": "Neal Stephenson",
+    "year": 1992,
+    "description": "A swordsman-hacker delivers pizza, explores the Metaverse, and uncovers a memetic virus."
+  },
+  {
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "year": 1951,
+    "description": "Mathematician Hari Seldon predicts galactic collapse and seeds a plan to preserve knowledge."
+  },
+  {
+    "title": "The Three-Body Problem",
+    "author": "Liu Cixin",
+    "year": 2006,
+    "description": "A secret contact with an alien civilization entangles Earth in a cosmic game across centuries."
+  },
+  {
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "year": 2011,
+    "description": "Stranded on Mars, an engineer survives with botany, ingenuity, and a lot of problem solving."
+  },
+  {
+    "title": "Hyperion",
+    "author": "Dan Simmons",
+    "year": 1989,
+    "description": "Pilgrims share interwoven tales on a doomed world haunted by a legendary creature."
+  },
+  {
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "year": 1979,
+    "description": "After Earth is demolished, an unwitting human hitchhikes the cosmos with an irreverent guidebook."
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "year": 1953,
+    "description": "In a future where books are burned, a fireman begins to question obedience and ignorance."
+  },
+  {
+    "title": "Children of Time",
+    "author": "Adrian Tchaikovsky",
+    "year": 2015,
+    "description": "Humanity\u2019s remnants encounter a world where uplifted species evolve into unexpected civilizations."
+  },
+  {
+    "title": "Annihilation",
+    "author": "Jeff VanderMeer",
+    "year": 2014,
+    "description": "An expedition enters a shifting, alien zone where nature and identity unravel."
+  },
+  {
+    "title": "Blindsight",
+    "author": "Peter Watts",
+    "year": 2006,
+    "description": "First contact with a truly alien intelligence challenges assumptions about consciousness and survival."
+  }
+]
